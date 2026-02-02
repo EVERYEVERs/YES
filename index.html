@@ -1,14 +1,24 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 음악 추천</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <script src="main.js" type="module" defer></script>
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
-</body>
+    <header>
+        <h1>AI가 추천하는 오늘의 음악</h1>
+    </header>
+    <main>
+        <div class="recommendation-controls">
+            <button id="recommend-btn">새로운 음악 추천받기</button>
+        </div>
+        <div id="music-container" class="music-grid">
+            <!-- 음악 카드가 여기에 추가됩니다. -->
+        </div>
+    </main>
+11</body>
 </html>
